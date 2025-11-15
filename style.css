@@ -1,0 +1,96 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background: linear-gradient(to right, #ffffff 50%, #EED4E0 50%);
+    width: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+header {
+    margin: 0;
+    background-color: black;
+    display: flex;
+}
+.logo {
+    flex:2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo {
+  font-family: "Inknut Antiqua", serif;
+  font-weight: 300;
+  font-style: normal;
+  color:azure
+}
+nav {
+    flex:5;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    margin-right: 40px;
+    gap: 40px;
+}
+nav a {
+  font-family: "Inknut Antiqua", serif;
+  font-weight: 300;
+  font-style: normal;
+  color:azure
+}
+h1 {
+font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  text-align: center;
+  font-style: normal;
+}
+.container {
+    display: flex;
+}
+.parfum {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+.parfum-img {
+    flex:3;
+    width:90%;
+    display: flex;
+    justify-content: center;
+}
+.parfum-h1 {
+    flex: 1;
+    width:90%;
+    display:flex;
+    justify-content: center;
+}
+.info {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-direction: column;
+    
+}
+
+.text {
+    font-size: 18px;
+    font-family: "Inknut Antiqua", serif;
+    font-weight: 200;
+}
+
+.car {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.car a {
+    text-decoration: none;
+    color: black;
+
+}
